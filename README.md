@@ -1,187 +1,203 @@
-![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Android Studio](https://img.shields.io/badge/IDE-Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
-![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Language-Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Android Studio](https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue?style=for-the-badge&logo=creativecommons&logoColor=white)
+![Developer](https://img.shields.io/badge/Developer-Christian%20Mosci-555555?style=for-the-badge)
+![Brand](https://img.shields.io/badge/Brand-Mosci%20Software-222222?style=for-the-badge)
 
-🇮🇹
-# Benvenuti su OVERNOTE!
+# OVERNOTE
 
-**Descrizione:**
-L'app per prendere note nel modo più facile che esista!
+### A personal project by Christian Mosci
 
-🗒 Con OVERNOTE, prendere appunti e gestire le tue attività quotidiane diventa un gioco da ragazzi. Che si tratti di checklist, appuntamenti importanti, pensieri personali, eventi significativi, liste della spesa o altro, OVERNOTE ti permette di creare e modificare con facilità. Lascia che la tua immaginazione ti guidi nella scoperta di tutte le funzionalità di questa straordinaria app! 🧾
-
-📅 Inoltre, OVERNOTE offre un calendario sempre aggiornato che ti aiuterà a programmare i tuoi appuntamenti con grande precisione. 🖋️
+🇮🇹 [Italiano](#-italiano) · 🇬🇧 [English](#-english)
 
 ---
 
-## Informazioni Generali
+🇮🇹 [Italiano](#-italiano)
 
-🇮🇹 OVERNOTE è un progetto interamente italiano, nato dalla passione e dalla voglia di imparare, inventare, creare, prototipare e condividere di un team italiano. 🤝
+## 🗒️ Cos'è OVERNOTE?
 
-🐸 Siamo qui a vostra disposizione per eventuali segnalazioni di Bug, Crash o altri problemi, solo così possiamo migliorare la nostra applicazione e offrire il massimo!! 🐞
+**OVERNOTE** è un'applicazione Android per prendere appunti, organizzare idee e gestire le attività quotidiane in modo semplice e intuitivo.
 
-🌍 A volte su OVERNOTE ti daremo dei suggerimenti per proteggere il nostro pianeta. Puoi disattivare i suggerimenti in qualsiasi momento, ma ricorda: un piccolo gesto può fare una grande differenza per te e per le future generazioni. Unisciti a noi e rendi la sostenibilità parte della tua routine quotidiana! 🌱
+Il progetto nasce dalla mia passione per lo sviluppo software, dalla voglia di sperimentare nuove tecnologie e dall'obiettivo di realizzare un'applicazione utile, accessibile e curata nei dettagli.
 
-📧 Hai domande o suggerimenti? Lasciaci un commento sullo store, siamo qui per aiutarti! Inoltre, puoi contattarci tramite email: [mosci.software@gmail.com](mailto:mosci.software@gmail.com).
+Con OVERNOTE puoi:
 
-🌙  Questa app supporta sia la modalità chiara che quella scura, e cambierà automaticamente in base al tema attualmente impostato sul tuo telefono. ☀️
+- Creare e organizzare appunti personali.
+- Gestire checklist e liste della spesa.
+- Annotare appuntamenti, idee ed eventi.
+- Organizzare le attività quotidiane.
+- Utilizzare un calendario integrato.
+- Personalizzare l'esperienza con modalità chiara e scura.
 
----
+## 👨‍💻 Autore e sviluppo
 
-## Privacy e Annunci:
+OVERNOTE è un progetto personale sviluppato da **Christian Mosci**, sotto il nome di **Mosci Software**.
 
-⚠️ Mosci Software si impegna a rispettare la privacy di ogni singolo utente. Per noi, la tua riservatezza è importante. Infatti, OVERNOTE non raccoglierà, invierà e gestirà MAI nessun dato, neanche con il consenso dell’utente. 🚫
+Mosci Software è il mio spazio personale dedicato allo sviluppo di applicazioni, alla sperimentazione tecnologica e alla realizzazione di progetti software indipendenti.
 
-•[Link Documento Politica sulla privacy di Overnote in italiano](https://docs.google.com/document/d/1LEVkgTfaZaWhvVYXVQ8EcS1luNMRVXfmchMwcfZR0bw/edit?usp=sharing).
+Questo repository nasce con l'obiettivo di condividere pubblicamente il progetto, rendere disponibile il codice sorgente e permettere ad altri sviluppatori di esplorare il funzionamento dell'applicazione.
 
-• OVERNOTE può mostrare annunci, ma questi annunci non sono basati sulla raccolta di dati personali degli utenti ma sono mostrati in base a contesti generici e al contenuto dell'app. 📣
+## 📦 Download e installazione
 
-• OVERNOTE mostra annunci SOLO per finanziare lo sviluppo dell'app e per offrire l’applicazione stessa gratuita agli utenti. 💸
+Puoi scaricare e installare OVERNOTE direttamente da questa repository.
 
-• OVERNOTE NON EFFETTUERÀ MAI il tracciamento degli utenti per scopi pubblicitari o di profilazione. 📍
+- **APK:** consulta la sezione [Releases](../../releases) per scaricare le versioni disponibili.
+- **Codice sorgente:** puoi scaricare il progetto direttamente da GitHub oppure clonare la repository.
 
-• Tutte le vostre note verranno salvate automaticamente nel vostro dispositivo. 📱
+Per installare l'APK, scarica il file sul tuo dispositivo Android e procedi con l'installazione, autorizzando eventualmente l'installazione da fonti esterne.
 
-• Per ulteriori informazioni sulla gestione dei dati da parte di Google AdMob (servizio utilizzato per fornire la pubblicità), ti invitiamo a consultare la loro politica sulla privacy. 🔏
+## 🛠️ Tecnologie utilizzate
 
----
+- Flutter
+- Dart
+- Android Studio
+- Android SDK
 
-## Installazione:
+## 🤝 Collaborazioni e contributi
 
-Per installare OVERNOTE sul tuo dispositivo Android, segui questo [link per il download dal Google Play Store](https://play.google.com/store/apps/details?id=com.moscisoftware.overnote&pcampaignid=web_share).
+Il progetto è aperto a suggerimenti, segnalazioni e contributi da parte della community.
 
-Se sei interessato a contribuire migliorando questa app, contattami all'indirizzo email [mosci.software@gmail.com](mailto:mosci.software@gmail.com) per discutere ulteriormente e ottenere accesso all'APK e al codice sorgente del progetto.
+Se sei uno sviluppatore, designer o semplicemente una persona interessata al progetto, puoi contribuire attraverso:
 
-Se vuoi guardare il trailer di questa app su YouTube --- > [Trailer Overnote](https://youtu.be/7VbY0fMCtTQ)
-
-Se vuoi guardare il Devlog di questa app su YouTube per capire come funziona --- > [Devlog Overnote](https://youtu.be/-9k4zIenpcE)
-
----
-
-Puoi contribuire a OVERNOTE in diverse aree, tra cui:
-
-- Implementazione di nuove funzionalità.
-- Risoluzione di bug esistenti.
-- Miglioramento dell'interfaccia utente.
-- Ottimizzazione delle prestazioni.
+- Segnalazione di bug e malfunzionamenti.
+- Proposte per nuove funzionalità.
+- Miglioramenti all'interfaccia grafica.
+- Ottimizzazione del codice e delle prestazioni.
 - Miglioramento della documentazione.
-  
-se sei uno sviluppatore, grafico o hai delle capacità e vuoi collaborare con me scrivi una email.
 
-## Note sul Progetto
+Puoi aprire una **Issue** o inviare una **Pull Request** direttamente su GitHub.
 
-Questo progetto non è open source e il codice sorgente non è pubblicamente disponibile. Tuttavia, sono alla ricerca di collaboratori qualificati e motivati che possano contribuire al suo sviluppo.
+Per collaborazioni o richieste puoi contattarmi:
 
-### Collaborazione
+📧 [mosci.software@gmail.com](mailto:mosci.software@gmail.com)
 
-Se sei interessato a dare una mano in questo progetto e ritieni di avere le competenze e l'impegno necessari, ti invito a contattarmi all'indirizzo email [mosci.software@gmail.com](mailto:mosci.software@gmail.com). Sarò lieto di discutere ulteriormente la tua partecipazione e fornirti maggiori dettagli sul progetto e sulle aree in cui potresti contribuire.
+## 🔐 Privacy
 
-Grazie per il tuo interesse e non vedo l'ora di poter collaborare con te!
+Le note e i contenuti personali creati con OVERNOTE sono destinati a essere conservati localmente sul dispositivo.
 
-Se hai domande o dubbi su come iniziare a contribuire, non esitare a contattarci! Siamo qui per aiutarti.
+Per maggiori informazioni consulta la [Privacy Policy in italiano](https://docs.google.com/document/d/1LEVkgTfaZaWhvVYXVQ8EcS1luNMRVXfmchMwcfZR0bw/edit?usp=sharing).
+
+## 🎬 Multimedia
+
+- [Trailer di OVERNOTE](https://youtu.be/7VbY0fMCtTQ)
+- [Devlog – Come è stato sviluppato OVERNOTE](https://youtu.be/-9k4zIenpcE)
+
+## 📄 Licenza
+
+Copyright © 2026 **Christian Mosci – Mosci Software**.
+
+Questo progetto è distribuito con licenza **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
+
+Sei libero di:
+
+- **Condividi** — copia e ridistribuisci il materiale.
+- **Adatta** — remixare, trasformare e sviluppare il materiale.
+
+Ai seguenti termini:
+
+- **Attribuzione:** bisogna dare il giusto merito all'autore originale, Christian Mosci.
+- **Non commerciale:** il materiale non può essere utilizzato per scopi commerciali.
+
+Licenza completa: [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+---
+
+🇬🇧 [English](#-english)
+
+## 🗒️ What is OVERNOTE?
+
+**OVERNOTE** is an Android application designed to help users take notes, organize ideas and manage everyday activities in a simple and intuitive way.
+
+The project was born from my passion for software development, my interest in experimenting with new technologies and my goal of creating a useful, accessible and carefully designed application.
+
+With OVERNOTE you can:
+
+- Create and organize personal notes.
+- Manage checklists and shopping lists.
+- Record appointments, ideas and events.
+- Organize everyday activities.
+- Use an integrated calendar.
+- Customize your experience with light and dark themes.
+
+## 👨‍💻 Author and development
+
+OVERNOTE is a personal project developed by **Christian Mosci**, under the name **Mosci Software**.
+
+Mosci Software is my personal space dedicated to application development, technology experimentation and independent software projects.
+
+This repository aims to make the project publicly available, share its source code and allow other developers to explore how the application works.
+
+## 📦 Download and installation
+
+You can download and install OVERNOTE directly from this repository.
+
+- **APK:** visit the [Releases](../../releases) section to download available versions.
+- **Source code:** download the project directly from GitHub or clone the repository.
+
+To install the APK, download it to your Android device and follow the installation instructions. You may need to allow installation from external sources.
+
+## 🛠️ Technologies
+
+- Flutter
+- Dart
+- Android Studio
+- Android SDK
+
+## 🤝 Contributions and collaboration
+
+The project welcomes suggestions, bug reports and contributions from the community.
+
+Whether you are a developer, designer or simply interested in the project, you can contribute by:
+
+- Reporting bugs and issues.
+- Suggesting new features.
+- Improving the user interface.
+- Optimizing code and performance.
+- Improving documentation.
+
+You can open an **Issue** or submit a **Pull Request** directly on GitHub.
+
+For collaborations or inquiries:
+
+📧 [mosci.software@gmail.com](mailto:mosci.software@gmail.com)
+
+## 🔐 Privacy
+
+Notes and personal content created with OVERNOTE are intended to be stored locally on the device.
+
+For more information, see the [English Privacy Policy](https://docs.google.com/document/d/1hQHJyn7c-Xfml92W7T9ySPf05oU-mLvazuuT1eyq_v8/edit?usp=sharing).
+
+## 🎬 Media
+
+- [OVERNOTE Trailer](https://youtu.be/7VbY0fMCtTQ)
+- [Devlog – How OVERNOTE was developed](https://youtu.be/-9k4zIenpcE)
 
 ---
 
-❤️  Vi ringraziamo per essere passato nella nostra app ❤️
+## 📄 License
 
+Copyright © 2026 **Christian Mosci – Mosci Software**.
 
-© 2024 Mosci Software
-🇮🇹
+This project is distributed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
 
----
-Segutemi!!
-[YouTube](https://www.youtube.com/channel/UC_w_Tv8mzTKADdcNQ_Iezow).
-[Instagram](https://instagram.com/christian_mosci/).
-[X](https://twitter.com/SPAC3TRUK).
----
-🇬🇧
-# Welcome to OVERNOTE!
-***Description:***
-The app to take notes in the easiest way!
+You are free to:
 
-🗒 With OVERNOTE, taking notes and managing your daily activities becomes a breeze. Whether it’s checklists, important appointments, personal thoughts, significant events, shopping lists or otherwise, OVERNOTE allows you to easily create and edit. Let your imagination guide you in discovering all the features of this amazing app! 🧾
+- **Share** — copy and redistribute the material.
+- **Adapt** — remix, transform and build upon the material.
 
-📅 In addition, OVERNOTE offers a constantly updated calendar that will help you plan your appointments with great precision. 🖋️
+Under the following terms:
+
+- **Attribution:** appropriate credit must be given to the original author, Christian Mosci.
+- **NonCommercial:** the material may not be used for commercial purposes.
+
+Full license: [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ---
 
-## General information
+❤️ Thanks for checking out OVERNOTE!
 
-OVERNOTE is an entirely Italian project, born from the passion and desire to learn, invent, create, prototype and share an Italian team. 🤝
+**Christian Mosci**  
+*Mosci Software – Independent Software Development*
 
-🐸 We are here for you for any bug reports, Crash or other problems, just so we can improve our application and offer you the best!! 🐞
-
-🌍 Sometimes on OVERNOTE we will give you suggestions to protect our planet. You can turn off suggestions at any time, but remember: a small gesture can make a big difference for you and future generations. Join us and make sustainability part of your daily routine! 🌱
-
-📧 Do you have any questions or suggestions? Leave us a comment on the store, we’re here to help! You can also contact us by email: [mosci.software@gmail.com](mailto:mosci.software@gmail.com).
-
-🌙  This app supports both light and dark mode, and will automatically change according to the theme currently set on your phone. ☀️
-
----
-
-## Privacy and Announcements:
-
-⚠️ Mosci Software is committed to respecting the privacy of every single user. For us, your privacy is important. In fact, OVERNOTE will NEVER collect, send and manage any data, even with your consent. 🚫
-
-• [Links Document Privacy Policy of Overnote in English](https://docs.google.com/document/d/1hQHJyn7c-Xfml92W7T9ySPf05oU-mLvazuuT1eyq_v8/edit?usp=sharing).
-
-• OVERNOTE may display ads, but these ads are not based on the collection of personal data of users but are shown based on generic contexts and the content of the app. 📣
-
-• OVERNOTE shows ads ONLY to finance the development of the app and to offer the app itself free to users. 💸
-
-• OVERNOTE WILL NEVER TRACK users for advertising or profiling purposes. 📍
-
-• All your notes will be automatically saved to your device. 📱
-
-• For more information about data management by Google admob (service used to provide advertising), please see their privacy policy. 🔏
-
----
-
-## Installation:
-
-To install OVERNOTE on your Android device, follow this [download link from the Google Play Store](https://play.google.com/store/apps/details?id=com.moscisoftware.overnote&pcampaignid=web_share).
-
-If you are interested in helping improve this app, please contact me at [mosci.software@gmail.com](mailto:mosci.software@gmail.com) to discuss further and gain access to the APK and the project source code.
-
-If you want to watch the trailer of this app on YouTube --- > [Trailer Overnote](https://youtu.be/7VbY0fMCtTQ)
-
-If you want to watch the Devlog of this app on YouTube to understand how it works --- > [Devlog Overnote](https://youtu.be/-9k4zIenpcE)
-
-
----
-
-You can contribute to OVERNOTE in several areas, including:
-
-- Implementation of new features.
-- Fixing of existing bugs.
-- Improvement of the user interface.
-- Optimization of performance.
-- Improvement of documentation.
-  
-if you are a developer, graphic designer or have skills and want to collaborate with me write an email.
-
-## Notes on the Project
-
-This project is not open source and the source code is not publicly available. However, they are looking for qualified and motivated employees who can contribute to its development.
-
-### Collaboration
-
-If you are interested in helping out with this project and feel that you have the necessary skills and commitment, please contact me at [mosci.software@gmail.com](mailto:mosci.software@gmail.com). I will be happy to discuss your participation further and give you more details about the project and the areas in which you could contribute.
-Thank you for your interest and I look forward to working with you!
-
-If you have any questions or concerns about how to start contributing, feel free to contact us! We are here to help.
-
----
-Follow me!!
-[YouTube](https://www.youtube.com/channel/UC_w_Tv8mzTKADdcNQ_Iezow).
-[Instagram](https://instagram.com/christian_mosci/).
-[X](https://twitter.com/SPAC3TRUK).
----
-
-❤️  Thank you for coming to our app ❤️
-
-
-© 2024 Mosci Software
-🇮🇹
+[YouTube](https://www.youtube.com/channel/UC_w_Tv8mzTKADdcNQ_Iezow) · [Instagram](https://instagram.com/christian_mosci/)
