@@ -2,7 +2,7 @@
 ![Android Studio](https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue?style=for-the-badge&logo=creativecommons&logoColor=white)
+![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue?style=for-the-badge)
 ![Developer](https://img.shields.io/badge/Developer-Christian%20Mosci-555555?style=for-the-badge)
 ![Brand](https://img.shields.io/badge/Brand-Mosci%20Software-222222?style=for-the-badge)
 
@@ -88,19 +88,24 @@ Per maggiori informazioni consulta la [Privacy Policy in italiano](https://docs.
 
 Copyright © 2026 **Christian Mosci – Mosci Software**.
 
-Questo progetto è distribuito con licenza **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
+Questo progetto è distribuito con licenza **PolyForm Noncommercial License 1.0.0**.
 
 Sei libero di:
 
-- **Condividi** — copia e ridistribuisci il materiale.
-- **Adatta** — remixare, trasformare e sviluppare il materiale.
+- **Utilizzare** — utilizzare il software per scopi non commerciali.
+- **Modificare** — modificare, adattare e sviluppare il codice sorgente.
+- **Condividere** — copiare e ridistribuire il software.
+- **Creare opere derivate** — realizzare versioni modificate del progetto per scopi non commerciali.
 
 Ai seguenti termini:
 
-- **Attribuzione:** bisogna dare il giusto merito all'autore originale, Christian Mosci.
-- **Non commerciale:** il materiale non può essere utilizzato per scopi commerciali.
+- **Attribuzione e avviso di copyright:** devono essere mantenuti gli avvisi di copyright e di licenza applicabili.
+- **Non commerciale:** il software non può essere utilizzato per scopi commerciali senza un'autorizzazione separata del titolare dei diritti.
+- **Redistribuzione:** la distribuzione del software deve rispettare tutte le condizioni previste dalla licenza.
 
-Licenza completa: [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+**Nota sul cambio di licenza:** la PolyForm Noncommercial License 1.0.0 si applica alle versioni di OVERNOTE rilasciate a partire dalla versione **[V.1.0.0 ]**. Le versioni precedenti rimangono soggette alle rispettive licenze originali, inclusa la GNU General Public License v3.0 (GPL-3.0). I permessi già concessi per le versioni precedenti non vengono revocati.
+
+Licenza completa: [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 ---
 
 🇬🇧 [English](#-english)
@@ -174,24 +179,28 @@ For more information, see the [English Privacy Policy](https://docs.google.com/d
 - [Devlog – How OVERNOTE was developed](https://youtu.be/-9k4zIenpcE)
 
 ---
-
 ## 📄 License
 
 Copyright © 2026 **Christian Mosci – Mosci Software**.
 
-This project is distributed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
+This project is distributed under the **PolyForm Noncommercial License 1.0.0**.
 
 You are free to:
 
-- **Share** — copy and redistribute the material.
-- **Adapt** — remix, transform and build upon the material.
+- **Use** — use the software for non-commercial purposes.
+- **Modify** — modify, adapt and develop the source code.
+- **Share** — copy and redistribute the software.
+- **Create derivative works** — create modified versions of the project for non-commercial purposes.
 
 Under the following terms:
 
-- **Attribution:** appropriate credit must be given to the original author, Christian Mosci.
-- **NonCommercial:** the material may not be used for commercial purposes.
+- **Attribution and Copyright Notice:** applicable copyright and license notices must be preserved.
+- **NonCommercial:** the software may not be used for commercial purposes without separate permission from the copyright holder.
+- **Redistribution:** redistribution must comply with all terms and conditions of the license.
 
-Full license: [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+**License transition notice:** the PolyForm Noncommercial License 1.0.0 applies to OVERNOTE versions released starting from version **[V.1.0.0 ]**. Previous versions remain subject to their original licenses, including the GNU General Public License v3.0 (GPL-3.0). Permissions already granted for previous versions are not revoked.
+
+Full license: [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
 ---
 
