@@ -1,0 +1,36 @@
+# Gradle
+/.gradle/
+.gradle/
+
+# Build outputs
+/captures/
+/build/
+
+# Local configuration
+/local.properties
+
+# Generated files
+GeneratedPluginRegistrant.java
+
+# Android signing credentials
+key.properties
+**/*.keystore
+**/*.jks
+
+# Signing credentials - never upload
+*.keystore
+*.jks
+key.properties
+
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IDE
+.idea/
+*.iml
